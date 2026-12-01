@@ -1,0 +1,90 @@
+.images{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: 100%;
+}
+.lessize{
+    max-width: 40%;
+    min-width: 20%;
+    margin-left: 3%;
+    
+    
+}
+.moresize{
+    max-width: 48%;
+    min-width: 20%;
+    background: linear-gradient
+    (56deg,rgb(9, 37, 9),
+    rgb(67, 116, 67),
+    rgb(58, 82, 58),
+    rgb(1, 27, 1));
+}
+
+.colors{
+   background-color: rgba(0, 128, 0, 0.582);
+  
+}
+.margins{
+    margin: 1%;
+    width: 100%;
+    box-shadow: 1px 0px 5px 5px rgb(3, 32, 3);
+}
+.samesize{
+    max-width: 45%;
+    color: rgb(202, 202, 202);
+    background-color: rgb(23, 44, 23);
+    font-size: 105%;
+}
+.textclr{
+    color: white;
+    padding-left: 2%;
+    background-color: rgb(19, 65, 19);
+    width: 80%;
+    margin-left: 8%;
+}
+.centa{
+    text-align: center;
+    box-shadow: 2px 1px 5px 5px rgb(173, 169, 169);
+    width: 97%;
+}
+img{
+    width: 90%;
+    height: 80%;
+    object-fit: cover;
+
+}
+.btns{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 2%;
+    
+}
+button{
+    font-size: 105%;
+    margin-left: 2%;
+    background-color: rgb(9, 54, 9);
+    margin-bottom: 2%;
+    color: white;
+    border: none;
+    border-radius: 2%;
+    
+}
+button:hover{
+    background-color: rgb(6, 95, 14);
+    box-shadow: 1px 0px 2px 3px rgb(7, 34, 7);
+}
+.foot{
+    width: 100%;
+    background-color: rgb(2, 54, 2);
+    color: white;
+    padding: 1%;
+    font-size: 110%;
+    text-align: center;
+}
+.me{
+    color: rgb(199, 195, 195);
+    background-color: rgb(2, 71, 2);
+    font-size: 113%;
+   
+}
